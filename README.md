@@ -1,7 +1,7 @@
 # Information Technology III B
 
 <p align="center">
-<img src="https://github.com/samuelexferri/unibg-info3b/blob/master/images/croce.png" width="200">
+<img src="https://github.com/samuelexferri/unibg-info3b/blob/main/images/croce.png" width="200">
 </p>
 
 Information Technology III B project
